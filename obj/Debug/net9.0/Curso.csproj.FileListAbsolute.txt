@@ -1,0 +1,8 @@
+C:\Users\sha-brcge1-itsup248\Curso\obj\Debug\net9.0\Curso.csproj.AssemblyReference.cache
+C:\Users\sha-brcge1-itsup248\Curso\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\sha-brcge1-itsup248\Curso\obj\Debug\net9.0\Curso.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sha-brcge1-itsup248\Curso\obj\Debug\net9.0\Curso.AssemblyInfoInputs.cache
+C:\Users\sha-brcge1-itsup248\Curso\obj\Debug\net9.0\Curso.AssemblyInfo.cs
+C:\Users\sha-brcge1-itsup248\Curso\obj\Debug\net9.0\Curso.csproj.CoreCompileInputs.cache
+C:\Users\sha-brcge1-itsup248\Curso\obj\Debug\net9.0\Curso.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\sha-brcge1-itsup248\Curso\obj\Debug\net9.0\Curso.MvcApplicationPartsAssemblyInfo.cache
